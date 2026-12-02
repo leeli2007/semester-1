@@ -65,3 +65,9 @@ CREATE TABLE reviews (
     comment    TEXT,                      -- optional, may be NULL
     FOREIGN KEY (order_id) REFERENCES orders(order_id)
 );
+
+CREATE TABLE test (
+    TID INTEGER PRIMARY KEY,
+    rating INTEGER DEFAULT 5 CHECK (rating BETWEEN 1 AND 5),
+    sex TEXT CHECK (sex IN ('F','M'))
+);
