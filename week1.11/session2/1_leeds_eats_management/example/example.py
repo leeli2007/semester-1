@@ -9,11 +9,10 @@ something similar to what you need.
 import sqlite3
 from pathlib import Path
 
-DB_PATH = Path("leeds_eats.db")
+DB_PATH = Path("week1.11/session2/1_leeds_eats_management/example/leeds_eats.db")
 
 def get_connection():
     """Open leeds_eats.db and return the connection.
-
     Foreign keys are off by default in SQLite, for every new connection, so
     turn them on straight away.
     """
